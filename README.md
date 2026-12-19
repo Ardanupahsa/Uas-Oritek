@@ -2,7 +2,7 @@
 
 **Program Studi Informatika — Fakultas Teknik — Universitas Bengkulu**  
 **Pendekatan:** Project-Based Learning + Transformative Learning (Target Kognitif C6 — Creating)  
-**Tim:** Muhammad Azhar Robbani (G1A025032), `[Nama Anggota 2 / NPM]`, `[Nama Anggota 3 / NPM]`
+**Tim:** Muhammad Azhar Robbani (G1A025032), Maqbul Fath (G1A025056), Ardanu Pahsa Daniswara (G1A025106)
 
 ## 1. Ringkasan Arsitektur
 Proyek ini merancang, mensimulasikan, menguji, dan merevisi subsistem **L1 Data Cache 1 KB (64 blok × 16 byte, ruang alamat 32-bit)** untuk mengatasi *conflict thrashing* pada akses *strided* sekaligus meminimalkan *compulsory miss* pada akses sekuensial tanpa membayar biaya komparator jalur kritis setinggi cache asosiatif penuh.
